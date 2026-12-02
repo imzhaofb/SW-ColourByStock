@@ -134,7 +134,7 @@ g1 = √(T1 / m)          g2 = (T2 / m²)^0.25          g3 = (T3 / m³)^(1/6)
 
 ## 五、安装
 
-仓库只提供源码 `ColourByStock.bas`，不放编译好的 `.swp` —— 二进制和源码容易脱节，拿到旧版二进制会踩已经修过的坑。编译一次只要两分钟：
+`dist/ColourByStock.swp` 有预编译好的宏，可以直接跑，但它是**旧构建**（编译于 2026-12-02 20:30，缺 v1.5 光照修复），详见 [dist/README.md](dist/README.md)。想拿到最新行为，按下面四步编译一次，两分钟：
 
 1. 打开 SolidWorks → `工具` → `宏` → `新建`，保存为 `ColourByStock.swp`
 2. 在 VBA 编辑器里（Alt+F11）删掉默认的 `Module1`

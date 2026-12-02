@@ -10,8 +10,9 @@ ehthumbs.db
 *.SLDASM~
 ~$*
 
-# 编译产物：宏二进制（源码是 .bas，二进制不入库）
+# 编译产物：宏二进制统一放在 dist/ 下，随源码一起入库
 *.swp
+!dist/*.swp
 *.swb
 *.dll
 *.exe
